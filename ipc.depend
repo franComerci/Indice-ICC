@@ -1,13 +1,13 @@
 # depslib dependency file v1.0
-1761170559 source:c:\users\admin\desktop\ipc\main.c
+1761237012 source:c:\users\admin\desktop\ipc\main.c
 	<stdio.h>
 	<stdlib.h>
 	"../funcionesTP.h"
 
-1761170559 source:c:\users\admin\desktop\ipc\funcionestp.c
+1761512533 source:c:\users\admin\desktop\ipc\funcionestp.c
 	"../funcionesTP.h"
 
-1761170559 c:\users\admin\desktop\funcionestp.h
+1761512488 c:\users\admin\desktop\funcionestp.h
 	<stdio.h>
 	<stdlib.h>
 	<stdbool.h>
